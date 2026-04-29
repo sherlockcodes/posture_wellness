@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Wellness Hub icon">
+  <rect width="128" height="128" rx="28" fill="#0f766e"/>
+  <path d="M37 82c12 13 42 13 54-8" fill="none" stroke="#ccfbf1" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="64" cy="36" r="13" fill="#f0fdfa"/>
+  <path d="M64 53v35M45 61h38" fill="none" stroke="#f0fdfa" stroke-width="10" stroke-linecap="round"/>
+</svg>
